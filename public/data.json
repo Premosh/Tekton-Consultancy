@@ -1,0 +1,169 @@
+{
+  "company": {
+    "name": "Tekton Consultancy",
+    "shortName": "TEKTON",
+    "location": "Sanepa, Lalitpur, Nepal",
+    "phones": ["+977-1-5522365"],
+    "emails": ["tektonconsultancy@live.com", "binayendrashrestha@yahoo.com"],
+    "whatsapp": ""
+  },
+  "hero": {
+    "eyebrow": "Sanepa, Lalitpur · Architectural design & supervision",
+    "title": "Designing and delivering buildings that last.",
+    "text": "Consulting architects, engineers, interior designers and project managers working together from architectural design through supervision.",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85",
+    "slides": [
+      {
+        "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85",
+        "label": "Integrated practice",
+        "title": "From first sketch to handover"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85",
+        "label": "Architecture",
+        "title": "Buildings designed to last"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1800&q=85",
+        "label": "Interior design",
+        "title": "Spaces with character and purpose"
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "architecture",
+      "number": "01",
+      "title": "Architectural design",
+      "text": "Concept, planning and detailed design for homes, hotels, offices and institutions.",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "engineering",
+      "number": "02",
+      "title": "Engineering",
+      "text": "Structural and civil design with a focus on safety and earthquake resilience.",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "interior-design",
+      "number": "03",
+      "title": "Interior design",
+      "text": "Interiors that match function, budget and the character of the space.",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "project-management",
+      "number": "04",
+      "title": "Project management",
+      "text": "Scheduling, cost control and site supervision from groundbreaking to handover.",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "projects": [
+    {
+      "id": "hillside-family-residence",
+      "title": "Hillside Family Residence",
+      "category": "Residential",
+      "status": "completed",
+      "featured": true,
+      "location": "Lalitpur",
+      "year": "Featured project",
+      "description": "A residential project shaped around hillside living, light and long-term comfort.",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "id": "lakeview-resort",
+      "title": "Lakeview Resort",
+      "category": "Hospitality",
+      "status": "completed",
+      "featured": true,
+      "location": "Pokhara",
+      "year": "Featured project",
+      "description": "A hospitality destination designed and delivered through a phased approach.",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "id": "central-business-tower",
+      "title": "Central Business Tower",
+      "category": "Commercial",
+      "status": "completed",
+      "featured": true,
+      "location": "Kathmandu",
+      "year": "Featured project",
+      "description": "A commercial building bringing together design, engineering and delivery expertise.",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80"
+    }
+  ],
+  "values": [
+    "Integrated expertise",
+    "Safety and resilience",
+    "Design with purpose"
+  ],
+  "stats": [
+    { "value": "20+", "label": "Years of practice" },
+    { "value": "000+", "label": "Projects delivered" },
+    { "value": "00", "label": "Districts reached" },
+    { "value": "4", "label": "Integrated disciplines" }
+  ],
+  "process": [
+    {
+      "number": "01",
+      "title": "Discover",
+      "text": "We understand your brief, site, priorities and ambition."
+    },
+    {
+      "number": "02",
+      "title": "Design",
+      "text": "We develop coordinated ideas into buildable design."
+    },
+    {
+      "number": "03",
+      "title": "Deliver",
+      "text": "We manage quality, cost and coordination on site."
+    },
+    {
+      "number": "04",
+      "title": "Handover",
+      "text": "We stay accountable through completion and handover."
+    }
+  ],
+  "board": [
+    {
+      "name": "Binayendra BDR. Shrestha",
+      "role": "Principal Architect / Proprietor",
+      "bio": "Leading Tekton Consultancy across architectural design, supervision and integrated project delivery.",
+      "photoUrl": ""
+    }
+  ],
+  "team": [
+    {
+      "name": "Binayendra BDR. Shrestha",
+      "role": "Principal Architect / Proprietor",
+      "bio": "Architecture leadership across concept, planning, design and supervision.",
+      "photoUrl": ""
+    },
+    {
+      "name": "Tekton Consultancy",
+      "role": "Consulting architects and engineers",
+      "bio": "A connected professional practice supporting design, technical coordination and delivery.",
+      "photoUrl": ""
+    },
+    {
+      "name": "Tekton Consultancy",
+      "role": "Interior designers",
+      "bio": "Interior environments shaped around function, budget and character.",
+      "photoUrl": ""
+    },
+    {
+      "name": "Tekton Consultancy",
+      "role": "Project management",
+      "bio": "Coordinating schedule, cost, site supervision and handover.",
+      "photoUrl": ""
+    }
+  ]
+}

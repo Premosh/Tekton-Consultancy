@@ -1,0 +1,418 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --color-ink: #f4f4f1;
+  --color-muted: #a8ada9;
+  --color-paper: #101010;
+  --color-accent: #c62828;
+  --color-line: #303030;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply m-0 bg-paper font-body text-ink;
+  }
+  a {
+    @apply text-inherit no-underline;
+  }
+}
+
+@layer components {
+  .nav {
+    @apply relative z-10 flex h-20 items-center justify-between bg-paper px-[5vw];
+  }
+  .brand {
+    @apply flex items-center gap-2.5 font-display text-lg font-bold tracking-wide;
+  }
+  .brand small {
+    @apply block font-body text-[8px] font-semibold tracking-[.2em] text-muted;
+  }
+  .brand-mark {
+    @apply grid h-[37px] w-[37px] place-items-center bg-accent text-ink;
+  }
+  .nav-links {
+    @apply flex items-center gap-7 text-[13px] font-semibold;
+  }
+  .nav-links a:hover,
+  .nav-links a.active,
+  .text-link:hover {
+    @apply text-[#a51f1f];
+  }
+  .nav-links a:not(.nav-call) {
+    @apply relative py-2;
+  }
+  .nav-links a.active:not(.nav-call)::after {
+    content: '';
+    @apply absolute bottom-0 left-0 right-0 h-0.5 bg-accent;
+  }
+  .nav-call {
+    @apply flex items-center gap-2 border border-ink px-4 py-3;
+  }
+  .menu-btn {
+    @apply hidden border-0 bg-transparent;
+  }
+  .hero {
+    @apply grid min-h-[calc(68vh-5rem)] grid-cols-2;
+  }
+  .hero-copy {
+    @apply px-[8vw] py-[clamp(60px,10vw,150px)];
+  }
+  .eyebrow {
+    @apply mb-5 text-[11px] font-bold uppercase tracking-[.19em] text-[#b32025];
+  }
+  .hero h1 {
+    @apply mb-7 font-display text-[clamp(48px,6.4vw,94px)] font-bold leading-[.98] tracking-[-.065em];
+  }
+  .hero-text {
+    @apply mb-9 max-w-[430px] text-base leading-7 text-muted;
+  }
+  .hero-stage { @apply relative min-h-[400px] overflow-hidden bg-[#202522]; perspective: 1200px; }
+  .hero-slides { @apply relative h-full min-h-[400px]; transform-style: preserve-3d; }
+  .hero-slide { @apply absolute inset-0 overflow-hidden bg-black shadow-2xl; transition: transform .8s cubic-bezier(.2,.75,.2,1), opacity .8s ease; }
+  .hero-slide img { @apply h-full w-full object-cover; }
+  .hero-slide:after { content: ""; @apply absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/75; }
+  .hero-slide.active { transform: translateZ(0) rotateY(0); z-index: 3; opacity: 1; }
+  .hero-slide.next { transform: translate3d(18%, 0, -180px) rotateY(-18deg); z-index: 2; opacity: .65; }
+  .hero-slide.previous { transform: translate3d(-18%, 0, -180px) rotateY(18deg); z-index: 1; opacity: .35; }
+  .hero-banner { @apply absolute bottom-20 left-8 z-[4] flex flex-col gap-2 text-white; }
+  .hero-banner small { @apply text-[10px] font-bold uppercase tracking-[.2em] text-accent; }
+  .hero-banner strong { @apply font-display text-2xl tracking-[-.03em] md:text-4xl; }
+  .hero-controls { @apply absolute bottom-7 right-8 z-[5] flex items-center gap-3 text-[10px] font-bold tracking-[.15em] text-white; }
+  .hero-controls button { @apply grid h-9 w-9 place-items-center border border-white/50 bg-black/20 transition hover:bg-accent hover:text-ink; }
+  .button {
+    @apply inline-flex cursor-pointer items-center gap-3 border-0 px-5 py-4 text-[13px] font-bold;
+  }
+  .button-accent {
+    @apply bg-accent;
+  }
+  .button-dark {
+    @apply bg-[#f4f4f1] text-[#111];
+  }
+  .button-light {
+    @apply bg-[#f4f4f1] text-[#111];
+  }
+  .section {
+    @apply px-[8vw] py-20;
+  }
+  .section-title {
+    @apply max-w-[590px];
+  }
+  .section-title h2,
+  .cta h2 {
+    @apply mb-5 font-display text-[clamp(36px,4.2vw,62px)] font-semibold leading-[1.02] tracking-[-.055em];
+  }
+  .muted {
+    @apply leading-7 text-muted;
+  }
+  .service-grid {
+    @apply mt-12 grid grid-cols-3 gap-[22px];
+  }
+  .service-card {
+    @apply bg-[#1b1b1b];
+  }
+  .service-card img {
+    @apply block h-[270px] w-full object-cover saturate-[.7];
+  }
+  .service-card > div {
+    @apply p-6;
+  }
+  .number {
+    @apply font-display text-xs font-semibold text-[#b32025];
+  }
+  .service-card h3 {
+    @apply mb-2 mt-7 font-display text-[22px] font-semibold tracking-[-.03em];
+  }
+  .service-card .muted {
+    @apply text-sm;
+  }
+  .text-link {
+    @apply mt-5 inline-flex items-center gap-2 text-[13px] font-bold;
+  }
+  .about {
+    @apply grid grid-cols-2 gap-[10vw] bg-[#1a1a1a];
+  }
+  .about-image {
+    @apply relative;
+  }
+  .about-image img {
+    @apply h-[560px] w-full object-cover;
+  }
+  .stamp {
+    @apply absolute bottom-6 right-[-28px] grid h-[100px] w-[100px] rotate-[10deg] place-content-center rounded-full bg-accent text-center font-display text-[13px] font-bold leading-tight;
+  }
+  .values {
+    @apply mt-9 border-t border-line pt-2;
+  }
+  .values p {
+    @apply m-0 flex items-center gap-3 border-b border-line py-3.5 text-sm;
+  }
+  .values svg {
+    @apply text-[#b32025];
+  }
+  .row-between {
+    @apply flex items-end justify-between;
+  }
+  .project-grid {
+    @apply mt-12 grid grid-cols-[1.3fr_1fr] gap-5;
+  }
+  .project-card {
+    @apply relative min-h-[380px] overflow-hidden bg-[#333];
+  }
+  .project-card.featured {
+    @apply row-span-2 min-h-[590px];
+  }
+  .project-card img {
+    @apply absolute h-full w-full object-cover duration-500;
+  }
+  .project-card:hover img {
+    @apply scale-[1.04];
+  }
+  .project-card:after {
+    content: "";
+    @apply absolute inset-x-0 bottom-0 top-[40%] bg-gradient-to-b from-transparent to-black/70;
+  }
+  .project-meta {
+    @apply absolute bottom-6 left-7 z-[1] text-white;
+  }
+  .project-meta span,
+  .project-meta p {
+    @apply text-[11px] uppercase tracking-[.08em] opacity-80;
+  }
+  .project-meta h3 {
+    @apply m-0 mt-2 font-display text-[27px] font-semibold;
+  }
+  .project-meta p {
+    @apply m-2 mt-2;
+  }
+  .cta {
+    @apply bg-accent px-[8vw] py-[120px] text-center;
+  }
+  .cta .eyebrow {
+    @apply text-[#7c1717];
+  }
+  .cta h2 {
+    @apply mb-9 text-[clamp(54px,9vw,120px)];
+  }
+  .contact {
+    @apply grid grid-cols-2 gap-[10vw];
+  }
+  .contact-details {
+    @apply mt-11 grid gap-3 text-sm;
+  }
+  .contact-details a {
+    @apply flex items-center gap-2.5 font-semibold;
+  }
+  form {
+    @apply grid gap-5;
+  }
+  label {
+    @apply grid gap-2 text-xs font-bold;
+  }
+  input,
+  textarea {
+    @apply border-0 border-b border-[#aeb4ac] bg-transparent px-0 py-3.5 font-body outline-none;
+  }
+  input:focus,
+  textarea:focus {
+    @apply border-accent;
+  }
+  form .button {
+    @apply mt-2 justify-self-start;
+  }
+  footer {
+    @apply flex items-center justify-between bg-[#080808] px-[5vw] py-7 text-[11px] text-white;
+  }
+  .whatsapp {
+    @apply font-bold text-accent;
+  }
+  .page-intro {
+    @apply bg-[#1a1a1a] px-[8vw] py-20;
+  }
+  .page-intro h1 {
+    @apply mb-6 font-display text-[clamp(48px,7vw,92px)] font-semibold leading-[.98] tracking-[-.06em];
+  }
+  .detail-copy {
+    @apply max-w-[1050px];
+  }
+  .detail-copy h2 {
+    @apply font-display text-[clamp(38px,5vw,68px)] font-semibold leading-tight tracking-[-.05em];
+  }
+  .detail-columns {
+    @apply mt-12 grid grid-cols-3 gap-5 border-t border-line;
+  }
+  .detail-columns p {
+    @apply pt-5 leading-7 text-muted;
+  }
+  .detail-columns b {
+    @apply text-ink;
+  }
+  .map-placeholder {
+    @apply mx-[8vw] mb-[120px] grid min-h-[260px] place-content-center bg-[#dfe3dc] text-center text-muted;
+  }
+  .map-placeholder p {
+    @apply font-bold text-ink;
+  }
+
+  .tk-hero { @apply relative min-h-[calc(100vh-6rem)] overflow-hidden border-b border-line; }
+  .tk-hero-copy { @apply relative z-[2] flex min-h-[calc(100vh-6rem)] max-w-[830px] flex-col justify-center px-[8vw] py-24; }
+  .tk-hero h1 { @apply max-w-[760px] font-display text-[clamp(52px,6.4vw,98px)] font-semibold leading-[.9] tracking-[-.075em] text-[#f4f4f1]; }
+  .tk-hero .eyebrow { @apply text-sm font-extrabold tracking-[.2em]; }
+  .tk-hero-intro { @apply mb-9 mt-9 max-w-[430px] text-base leading-7 text-white/75; }
+  .tk-hero-copy .button { @apply min-w-[310px] self-start justify-center text-base; }
+  .tk-hero-image { @apply absolute inset-0 overflow-hidden bg-[#222]; }
+  .tk-hero-image img { @apply h-full w-full object-cover; }
+  .tk-hero-image:after { content: ""; @apply absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-black/25; }
+  .tk-carousel { @apply absolute inset-0; perspective: 1400px; transform-style: preserve-3d; }
+  .tk-carousel-slide { @apply absolute inset-0 opacity-0 transition-[transform,opacity] duration-1000 ease-out; backface-visibility: hidden; }
+  .tk-carousel-slide.active { @apply z-[2] opacity-100; transform: translate3d(0,0,0) rotateY(0deg) scale(1); }
+  .tk-carousel-slide.next { @apply z-[1] opacity-40; transform: translate3d(18%,0,-220px) rotateY(-16deg) scale(.9); }
+  .tk-carousel-slide.previous { @apply z-[1] opacity-40; transform: translate3d(-18%,0,-220px) rotateY(16deg) scale(.9); }
+  .tk-carousel-slide.hidden { transform: translate3d(0,0,-400px) scale(.8); }
+  .tk-carousel-dots { @apply absolute bottom-8 right-8 z-[4] flex gap-2; }
+  .tk-carousel-dots button { @apply h-2 w-2 rounded-full border border-white/70 bg-transparent p-0; }
+  .tk-carousel-dots button.active { @apply bg-accent; }
+  .tk-hero-side { @apply absolute bottom-8 right-8 z-[2] text-[10px] font-bold tracking-[.2em] text-white/70 [writing-mode:vertical-rl]; }
+  .tk-manifesto { @apply grid grid-cols-[.4fr_1fr_.7fr] gap-12 border-b border-line px-[8vw] py-[clamp(76px,9vw,128px)]; }
+  .tk-index, .tk-section-label span { @apply text-xs font-bold tracking-[.18em] text-accent; }
+  .tk-manifesto h2 { @apply max-w-3xl font-display text-[clamp(38px,5vw,76px)] font-semibold leading-[.98] tracking-[-.06em]; }
+  .tk-manifesto p { @apply self-end text-base leading-7 text-muted; }
+  .tk-disciplines, .tk-work { @apply px-[8vw] py-[clamp(72px,8vw,116px)]; }
+  .tk-section-label { @apply mb-12 flex items-center gap-4 text-sm; }
+  .tk-section-label p { @apply m-0 uppercase tracking-[.18em] text-muted; }
+  .tk-section-label a { @apply ml-auto inline-flex items-center gap-2 font-bold; }
+  .tk-discipline-grid { @apply grid grid-cols-4 border-l border-line; }
+  .tk-discipline { @apply relative flex min-h-[360px] flex-col justify-end overflow-hidden border-r border-t border-line p-7 transition hover:bg-[#1d1d1d]; }
+  .tk-discipline:after { content: ""; @apply absolute inset-0 z-[1] bg-gradient-to-t from-black/95 via-black/40 to-black/10; }
+  .tk-discipline-image { @apply absolute inset-0 h-full w-full object-cover grayscale-[.2] opacity-80 transition duration-500; }
+  .tk-discipline:hover .tk-discipline-image { @apply scale-105 opacity-100; }
+  .tk-discipline span, .tk-discipline h3, .tk-discipline p { @apply relative z-[2]; }
+  .tk-discipline span { @apply absolute left-7 top-7 z-[2] text-2xl font-bold text-white; }
+  .tk-discipline h3 { @apply mt-3 font-display text-2xl font-semibold tracking-[-.04em] text-white; }
+  .tk-discipline p { @apply mt-3 text-sm leading-6 text-white/75; }
+  .tk-work { @apply border-t border-line; }
+  .tk-feature-project { @apply relative block min-h-[590px] overflow-hidden bg-[#222]; }
+  .tk-feature-project img { @apply absolute h-full w-full object-cover transition duration-700; }
+  .tk-feature-project:hover img { @apply scale-105; }
+  .tk-feature-project:after { content: ""; @apply absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent; }
+  .tk-feature-project > div { @apply absolute bottom-10 left-10 z-[1] text-white; }
+  .tk-feature-project p { @apply text-xs uppercase tracking-[.16em] text-accent; }
+  .tk-feature-project h2 { @apply mt-3 font-display text-[clamp(38px,6vw,84px)] font-semibold leading-none tracking-[-.06em]; }
+  .tk-feature-project span { @apply mt-6 inline-flex items-center gap-2 text-sm font-bold; }
+  .tk-project-list { @apply border-b border-line; }
+  .tk-project-list a { @apply grid grid-cols-[50px_1fr_1fr_24px] items-center gap-4 border-x border-b border-line py-5 transition hover:bg-[#1d1d1d]; }
+  .tk-project-list span { @apply pl-5 text-xs font-bold text-accent; }
+  .tk-project-list strong { @apply font-display text-xl; }
+  .tk-project-list small { @apply text-xs uppercase tracking-[.14em] text-muted; }
+  .tk-statement { @apply bg-accent px-[8vw] py-[clamp(76px,8vw,112px)] text-[#111]; }
+  .tk-statement .eyebrow { @apply text-[#681010]; }
+  .tk-statement h2 { @apply max-w-[900px] font-display text-[clamp(42px,5vw,72px)] font-semibold leading-[.96] tracking-[-.06em]; }
+  .tk-statement .text-link { @apply mt-8 text-[#111]; }
+}
+
+.nav { @apply h-24 border-b border-line; }
+.brand { @apply uppercase tracking-[.08em]; }
+.brand-mark { @apply rounded-none; }
+.nav-links { @apply uppercase tracking-[.12em]; }
+.nav-call { @apply border-accent text-accent; }
+.page-intro { @apply relative overflow-hidden border-b border-line bg-[#101010] px-[8vw] py-[clamp(90px,12vw,170px)]; }
+.page-intro:after { content: "TEKTON"; @apply pointer-events-none absolute -bottom-10 right-[5vw] font-display text-[clamp(100px,20vw,300px)] font-bold leading-none tracking-[-.1em] text-white/[.025]; }
+.page-intro h1 { @apply relative z-[1] max-w-5xl text-[clamp(60px,9vw,148px)]; }
+.page-intro .hero-text { @apply relative z-[1] max-w-xl; }
+.service-card { @apply overflow-hidden border border-line transition duration-300 hover:-translate-y-1 hover:border-accent; }
+.service-card img { @apply grayscale-[.3] transition duration-500; }
+.service-card:hover img { @apply scale-105 grayscale-0; }
+.detail-columns p { @apply border-l border-accent pl-5; }
+footer { @apply border-t border-line; }
+
+@media (max-width: 760px) {
+  .nav {
+    @apply h-[70px];
+  }
+  .menu-btn {
+    @apply block;
+  }
+  .nav-links {
+    @apply absolute left-0 right-0 top-[70px] hidden flex-col items-start border-t border-line bg-paper p-5 px-[8vw];
+  }
+  .nav-links.open {
+    @apply flex;
+  }
+  .hero,
+  .about,
+  .contact,
+  .tk-hero {
+    @apply grid-cols-1;
+  }
+  .tk-hero { @apply min-h-0; }
+  .tk-hero-copy { @apply py-24; }
+  .tk-hero-image { @apply min-h-[420px]; }
+  .tk-hero-side { @apply hidden; }
+  .tk-manifesto { @apply grid-cols-1 gap-8; }
+  .tk-manifesto p { @apply max-w-md; }
+  .tk-discipline-grid { @apply grid-cols-1; }
+  .tk-discipline { @apply min-h-0 py-8; }
+  .tk-discipline h3 { @apply mt-12; }
+  .tk-feature-project { @apply min-h-[440px]; }
+  .tk-feature-project > div { @apply bottom-7 left-6; }
+  .tk-project-list a { @apply grid-cols-[32px_1fr_24px]; }
+  .tk-project-list small { @apply col-start-2 row-start-2; }
+  .hero-copy {
+    @apply py-[75px];
+  }
+  .hero-stage {
+    @apply min-h-[300px];
+  }
+  .hero-slides { @apply min-h-[300px]; }
+  .section {
+    @apply py-14;
+  }
+  .service-grid {
+    @apply mt-10 grid-cols-1;
+  }
+  .about-image img {
+    @apply h-[400px];
+  }
+  .about > div:last-child {
+    @apply pt-5;
+  }
+  .stamp {
+    @apply right-2.5;
+  }
+  .project-grid {
+    @apply mt-10 grid-cols-1;
+  }
+  .project-card,
+  .project-card.featured {
+    @apply min-h-[400px];
+  }
+  .desktop-link {
+    @apply hidden;
+  }
+  .row-between {
+    @apply block;
+  }
+  .contact {
+    @apply gap-14;
+  }
+  .cta {
+    @apply py-[90px];
+  }
+  footer {
+    @apply flex-col items-start gap-5;
+  }
+  .page-intro {
+    @apply px-[8vw] py-20;
+  }
+  .detail-columns {
+    @apply grid-cols-1;
+  }
+  .map-placeholder {
+    @apply mb-20;
+  }
+}
