@@ -13,7 +13,9 @@ export default function Header({ company }) {
     ["Contact", "/contact"],
   ];
   return (
-    <header className="nav">
+    <header className="site-header">
+      <div className="utility-bar"><span>TEKTON / INTEGRATED PRACTICE</span><span>ARCHITECTURE / ENGINEERING / DELIVERY</span></div>
+      <div className="nav">
       <Link className="brand" to="/">
         <span className="brand-mark">
           <Compass size={21} />
@@ -45,6 +47,7 @@ export default function Header({ company }) {
           <Phone size={15} /> Call us
         </a>
       </nav>
+      </div>
     </header>
   );
 }

@@ -6,7 +6,7 @@ export default function ProjectDirectory({ projects }) {
   const visible = projects.filter((project) => project.status === status);
   const setStatus = (next) => setParams({ status: next });
   return (
-    <section className="bg-[#151515] px-[8vw] py-20 max-md:py-14">
+    <section className="project-directory bg-[#151515] px-[8vw] py-20 max-md:py-14">
       <nav
         className="mb-16 flex justify-center gap-7 text-xl font-bold uppercase max-md:mb-10 max-md:gap-4 max-md:text-sm"
         aria-label="Project status"

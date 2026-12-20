@@ -21,7 +21,7 @@ export default function AboutPage({ data }) {
           title="The value is in the connection."
           text="Tekton brings four disciplines into one accountable practice. That means fewer gaps between concept and construction, stronger decisions under pressure and a better result for the people who use the building."
         />
-        <div className="detail-columns">
+        <div className="detail-columns process-cards">
           <p>
             <b>01 — Listen</b>
             <br />

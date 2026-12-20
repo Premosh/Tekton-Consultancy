@@ -6,7 +6,7 @@ export default function ContactPage({ data }) {
       <section className="page-intro">
         <p className="eyebrow">Contact</p>
         <h1>
-          Bring us the
+          Bring us your
           <br />
           difficult brief.
         </h1>

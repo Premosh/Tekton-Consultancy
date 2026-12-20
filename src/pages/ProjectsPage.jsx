@@ -5,7 +5,7 @@ export default function ProjectsPage({ data }) {
       <section className="page-intro">
         <p className="eyebrow">Our projects</p>
         <h1>
-          Work that earns
+          Work worth
           <br />
           its place.
         </h1>

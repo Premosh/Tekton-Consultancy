@@ -7,7 +7,7 @@ export default function ServicesPage({ data }) {
       <section className="page-intro">
         <p className="eyebrow">Our services</p>
         <h1>
-          One practice.
+          One team.
           <br />
           Every layer.
         </h1>

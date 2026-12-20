@@ -1,6 +1,6 @@
 export default function ProofBar({ stats }) {
   return (
-    <section className="grid grid-cols-4 border-y border-line bg-[#171717] px-[8vw] py-8 max-md:grid-cols-1 max-md:gap-6">
+    <section className="proof-bar grid grid-cols-4 border-y border-line bg-[#171717] px-[8vw] py-8 max-md:grid-cols-1 max-md:gap-6">
       {stats.map((stat) => (
         <div
           key={stat.label}

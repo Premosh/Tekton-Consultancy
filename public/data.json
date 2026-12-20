@@ -33,7 +33,7 @@
   "services": [
     {
       "id": "architecture",
-      "number": "01",
+      "number": "I",
       "title": "Architectural design",
       "text": "Concept, planning and detailed design for homes, hotels, offices and institutions.",
       "featured": true,
@@ -41,7 +41,7 @@
     },
     {
       "id": "engineering",
-      "number": "02",
+      "number": "II",
       "title": "Engineering",
       "text": "Structural and civil design with a focus on safety and earthquake resilience.",
       "featured": true,
@@ -49,7 +49,7 @@
     },
     {
       "id": "interior-design",
-      "number": "03",
+      "number": "III",
       "title": "Interior design",
       "text": "Interiors that match function, budget and the character of the space.",
       "featured": true,
@@ -57,7 +57,7 @@
     },
     {
       "id": "project-management",
-      "number": "04",
+      "number": "IV",
       "title": "Project management",
       "text": "Scheduling, cost control and site supervision from groundbreaking to handover.",
       "featured": true,
