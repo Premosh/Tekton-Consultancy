@@ -2,15 +2,19 @@ import SectionTitle from "../components/common/SectionTitle";
 
 function People({ people }) {
   return (
-    <div className="grid grid-cols-2 gap-5 max-md:grid-cols-1">
+    <div className="people-grid">
       {people.map((person) => (
-        <article key={person.name} className="border-t-2 border-accent bg-[#1b1b1b] p-7 transition hover:bg-[#222]">
-          {person.photoUrl ? <img className="mb-6 h-24 w-24 rounded-full object-cover" src={person.photoUrl} alt={person.name} loading="lazy" /> : <div className="mb-6 grid h-24 w-24 place-items-center rounded-full bg-accent font-display text-xl font-semibold" aria-label={`${person.name} photo placeholder`}>{person.name.split(" ").map((part) => part[0]).join("").slice(0, 2)}</div>}
+        <article key={person.name} className="person-card">
+          <div className="person-photo-wrap person-photo-circle">
+            {person.photoUrl ? <img className="person-photo" src={person.photoUrl} alt={`${person.name}, ${person.role}`} loading="lazy" /> : <div className="person-initials" aria-label={`Photo placeholder for ${person.name}`}>{person.name.split(" ").map((part) => part[0]).join("").slice(0, 2)}</div>}
+          </div>
+          <div className="person-card-copy">
           <h3 className="font-display text-2xl font-semibold text-[#f4f4f1]">{person.name}</h3>
           <p className="mt-1 text-sm font-bold uppercase tracking-[.12em] text-ink">
             {person.role}
           </p>
           <p className="mt-4 text-sm leading-7 text-muted">{person.bio}</p>
+          </div>
         </article>
       ))}
     </div>

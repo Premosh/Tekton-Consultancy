@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
 import RevealSection from "../components/common/RevealSection";
@@ -24,7 +24,22 @@ export default function HomePage({ data }) {
     const timer = window.setInterval(() => setActiveSlide((current) => (current + 1) % slides.length), 6000);
     return () => window.clearInterval(timer);
   }, [slides.length, reducedMotion]);
-  const [leadProject, ...otherProjects] = data.projects.filter((project) => project.featured);
+  const projects = data.projects;
+  const [activeProject, setActiveProject] = useState(0);
+  const selectedProject = projects[activeProject];
+  const [projectCarouselPaused, setProjectCarouselPaused] = useState(false);
+  const goToProject = (direction) => setActiveProject((current) => (current + direction + projects.length) % projects.length);
+  useEffect(() => {
+    projects.forEach((project) => {
+      const image = new Image();
+      image.src = project.image;
+    });
+  }, [projects]);
+  useEffect(() => {
+    if (reducedMotion || projectCarouselPaused || projects.length < 2) return undefined;
+    const timer = window.setInterval(() => setActiveProject((current) => (current + 1) % projects.length), 10000);
+    return () => window.clearInterval(timer);
+  }, [projects.length, reducedMotion, projectCarouselPaused]);
   return (
     <main className="tekton-home">
       <section className="tk-hero">
@@ -74,12 +89,19 @@ export default function HomePage({ data }) {
 
       <RevealSection className="tk-work motion-reveal">
         <div className="tk-section-label"><p>Selected work</p><Link to="/projects">View all <ArrowUpRight size={15} /></Link></div>
-        <MotionLink to={`/projects/${leadProject.id}`} className="tk-feature-project" whileHover={{ scale: 1.005 }} whileTap={{ scale: 0.99 }}>
-          <img src={leadProject.image} alt={leadProject.title} />
-          <div><p>{leadProject.category} · {leadProject.location}</p><h2>{leadProject.title}</h2><span>View case study <ArrowUpRight size={18} /></span></div>
-        </MotionLink>
-        <div className="tk-project-list">
-          {otherProjects.map((project, index) => <MotionLink to={`/projects/${project.id}`} key={project.id} whileHover={{ x: 5 }} whileTap={{ scale: 0.99 }}><span>0{index + 2}</span><strong>{project.title}</strong><small>{project.category} · {project.location}</small><ArrowUpRight size={17} /></MotionLink>)}
+        <div className="tk-work-carousel" aria-roledescription="carousel" aria-label="Selected projects" onMouseEnter={() => setProjectCarouselPaused(true)} onMouseLeave={() => setProjectCarouselPaused(false)} onFocus={() => setProjectCarouselPaused(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setProjectCarouselPaused(false); }}>
+          <MotionLink to={`/projects/${selectedProject.id}`} className="tk-feature-project" whileTap={{ scale: 0.995 }}>
+            {projects.map((project, index) => <img key={project.id} className={index === activeProject ? "tk-work-slide is-active" : "tk-work-slide"} src={project.image} alt={index === activeProject ? (project.imageSource ? `Representative image for ${project.category}` : project.title) : ""} aria-hidden={index !== activeProject} loading={index === activeProject ? "eager" : "lazy"} />)}
+            <div><p>{selectedProject.category} · {selectedProject.location}</p><h2>{selectedProject.title}</h2><span>View case study <ArrowUpRight size={18} /></span></div>
+          </MotionLink>
+          <div className="tk-work-carousel-controls">
+            <div className="tk-work-carousel-position"><span>{String(activeProject + 1).padStart(2, "0")}</span><span className="tk-work-carousel-track"><i style={{ width: `${((activeProject + 1) / projects.length) * 100}%` }} /></span><span>{String(projects.length).padStart(2, "0")}</span></div>
+            <div className="tk-work-carousel-title"><strong>{selectedProject.title}</strong><small>{selectedProject.category} · {selectedProject.location}</small></div>
+            <div className="tk-work-carousel-buttons">
+              <button type="button" onClick={() => goToProject(-1)} aria-label="Previous project"><ArrowLeft size={18} /></button>
+              <button type="button" onClick={() => goToProject(1)} aria-label="Next project"><ArrowRight size={18} /></button>
+            </div>
+          </div>
         </div>
       </RevealSection>
 

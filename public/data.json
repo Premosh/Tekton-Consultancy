@@ -3,8 +3,13 @@
     "name": "Tekton Consultancy",
     "shortName": "TEKTON",
     "location": "Sanepa, Lalitpur, Nepal",
-    "phones": ["+977-1-5522365"],
-    "emails": ["tektonconsultancy@live.com", "binayendrashrestha@yahoo.com"],
+    "phones": [
+      "+977-1-5522365"
+    ],
+    "emails": [
+      "tektonconsultancy@live.com",
+      "binayendrashrestha@yahoo.com"
+    ],
     "whatsapp": ""
   },
   "hero": {
@@ -74,7 +79,45 @@
       "location": "Lalitpur",
       "year": "Featured project",
       "description": "A residential project shaped around hillside living, light and long-term comfort.",
-      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
+      "designFocus": [
+        "Hillside orientation and views",
+        "Natural light in living spaces",
+        "Comfortable family circulation"
+      ],
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+      "story": [
+        "The imagined brief begins with a family seeking a quiet home on a sloping site. The layout explores how everyday spaces might open toward the landscape while retaining privacy.",
+        "A sequence of shared and private rooms gives the concept its structure. Carefully placed openings bring daylight deep into the living areas and frame changing views throughout the day."
+      ],
+      "gallery": [
+        {
+          "src": "/images/case-studies/house-exterior.jpg",
+          "caption": "Exterior study"
+        },
+        {
+          "src": "/images/case-studies/house-living.jpg",
+          "caption": "Spatial study"
+        },
+        {
+          "src": "/images/case-studies/house-interior.jpg",
+          "caption": "Interior detail"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "/images/drawings/hillside-family-residence-1.svg",
+          "title": "Plan study"
+        },
+        {
+          "src": "/images/drawings/hillside-family-residence-2.svg",
+          "title": "Elevation study"
+        }
+      ],
+      "video": {
+        "src": "https://videos.pexels.com/video-files/3191887/3191887-uhd_2560_1440_25fps.mp4",
+        "title": "Project overview",
+        "description": "Sample architecture footage from Pexels."
+      }
     },
     {
       "id": "lakeview-resort",
@@ -85,7 +128,45 @@
       "location": "Pokhara",
       "year": "Featured project",
       "description": "A hospitality destination designed and delivered through a phased approach.",
-      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80"
+      "designFocus": [
+        "Guest arrival and circulation",
+        "Connections to the surrounding landscape",
+        "Coordinated delivery across phases"
+      ],
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80",
+      "story": [
+        "This sample hospitality brief imagines a retreat organized around the experience of arriving and settling into a landscape.",
+        "The concept connects guest rooms, gathering areas and outdoor spaces through a legible circulation route. A phased approach allows each part of the destination to develop within a coherent plan."
+      ],
+      "gallery": [
+        {
+          "src": "/images/case-studies/resort-exterior.jpg",
+          "caption": "Exterior study"
+        },
+        {
+          "src": "/images/case-studies/resort-room.jpg",
+          "caption": "Spatial study"
+        },
+        {
+          "src": "/images/case-studies/resort-lounge.jpg",
+          "caption": "Interior detail"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "/images/drawings/lakeview-resort-1.svg",
+          "title": "Plan study"
+        },
+        {
+          "src": "/images/drawings/lakeview-resort-2.svg",
+          "title": "Elevation study"
+        }
+      ],
+      "video": {
+        "src": "https://videos.pexels.com/video-files/3191887/3191887-uhd_2560_1440_25fps.mp4",
+        "title": "Project overview",
+        "description": "Sample architecture footage from Pexels."
+      }
     },
     {
       "id": "central-business-tower",
@@ -96,7 +177,45 @@
       "location": "Kathmandu",
       "year": "Featured project",
       "description": "A commercial building bringing together design, engineering and delivery expertise.",
-      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80"
+      "designFocus": [
+        "Flexible commercial floor planning",
+        "Coordination of architecture and engineering",
+        "Efficient access and circulation"
+      ],
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80",
+      "story": [
+        "The sample brief considers a commercial tower with adaptable spaces for different kinds of tenants.",
+        "The design explores a clear building core, efficient floor plates and a welcoming ground level. Coordinating the facade and structural system helps establish a consistent architectural rhythm."
+      ],
+      "gallery": [
+        {
+          "src": "/images/case-studies/office-exterior.jpg",
+          "caption": "Exterior study"
+        },
+        {
+          "src": "/images/case-studies/office-workspace.jpg",
+          "caption": "Spatial study"
+        },
+        {
+          "src": "/images/case-studies/office-meeting.jpg",
+          "caption": "Interior detail"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "/images/drawings/central-business-tower-1.svg",
+          "title": "Plan study"
+        },
+        {
+          "src": "/images/drawings/central-business-tower-2.svg",
+          "title": "Elevation study"
+        }
+      ],
+      "video": {
+        "src": "https://videos.pexels.com/video-files/3191887/3191887-uhd_2560_1440_25fps.mp4",
+        "title": "Project overview",
+        "description": "Sample architecture footage from Pexels."
+      }
     },
     {
       "id": "community-college-campus",
@@ -107,8 +226,46 @@
       "location": "Bhaktapur",
       "year": "Completed project",
       "description": "A campus concept focused on practical teaching spaces, shared circulation and welcoming gathering areas.",
+      "designFocus": [
+        "Adaptable teaching spaces",
+        "Shared student gathering areas",
+        "Clear movement through the campus"
+      ],
       "image": "/images/community-college-campus.jpg",
-      "imageSource": "https://images.unsplash.com/photo-1562774053-701939374585"
+      "imageSource": "https://images.unsplash.com/photo-1562774053-701939374585",
+      "story": [
+        "This illustrative campus story starts with the needs of students and teachers, with spaces for learning, meeting and working independently.",
+        "The concept places shared facilities along an intuitive circulation route. Teaching rooms and informal gathering areas are arranged to support both scheduled classes and everyday campus life."
+      ],
+      "gallery": [
+        {
+          "src": "/images/case-studies/campus-exterior.jpg",
+          "caption": "Exterior study"
+        },
+        {
+          "src": "/images/case-studies/campus-library.jpg",
+          "caption": "Spatial study"
+        },
+        {
+          "src": "/images/case-studies/campus-room.jpg",
+          "caption": "Interior detail"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "/images/drawings/community-college-campus-1.svg",
+          "title": "Plan study"
+        },
+        {
+          "src": "/images/drawings/community-college-campus-2.svg",
+          "title": "Elevation study"
+        }
+      ],
+      "video": {
+        "src": "https://videos.pexels.com/video-files/3191887/3191887-uhd_2560_1440_25fps.mp4",
+        "title": "Project overview",
+        "description": "Sample architecture footage from Pexels."
+      }
     },
     {
       "id": "corporate-office-fit-out",
@@ -119,8 +276,46 @@
       "location": "Kathmandu",
       "year": "Completed project",
       "description": "An office interior shaped around flexible work areas, meeting spaces and a cohesive material palette.",
+      "designFocus": [
+        "Flexible individual and collaborative work areas",
+        "Meeting room planning",
+        "A cohesive interior material palette"
+      ],
       "image": "/images/corporate-office-fit-out.jpg",
-      "imageSource": "https://images.unsplash.com/photo-1497366811353-6870744d04b2"
+      "imageSource": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+      "story": [
+        "The sample office brief explores how a workplace can support focused tasks alongside collaboration and meetings.",
+        "The proposed arrangement balances shared work areas with quieter rooms. A restrained palette and clear wayfinding give the interiors a consistent identity."
+      ],
+      "gallery": [
+        {
+          "src": "/images/case-studies/office-workspace.jpg",
+          "caption": "Exterior study"
+        },
+        {
+          "src": "/images/case-studies/office-meeting.jpg",
+          "caption": "Spatial study"
+        },
+        {
+          "src": "/images/case-studies/house-interior.jpg",
+          "caption": "Interior detail"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "/images/drawings/corporate-office-fit-out-1.svg",
+          "title": "Plan study"
+        },
+        {
+          "src": "/images/drawings/corporate-office-fit-out-2.svg",
+          "title": "Elevation study"
+        }
+      ],
+      "video": {
+        "src": "https://videos.pexels.com/video-files/3191887/3191887-uhd_2560_1440_25fps.mp4",
+        "title": "Project overview",
+        "description": "Sample architecture footage from Pexels."
+      }
     },
     {
       "id": "garden-villas",
@@ -131,8 +326,46 @@
       "location": "Chitwan",
       "year": "Completed project",
       "description": "A residential villa design centered on garden views, comfortable living spaces and connections to the outdoors.",
+      "designFocus": [
+        "Views into the garden",
+        "Indoor and outdoor connections",
+        "Comfortable residential layouts"
+      ],
       "image": "/images/garden-villas.jpg",
-      "imageSource": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde"
+      "imageSource": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+      "story": [
+        "This illustrative residential brief imagines villas with living spaces oriented toward planted gardens.",
+        "The concept uses sheltered transitions between inside and outside. Openings frame greenery, while private rooms sit away from the main gathering spaces."
+      ],
+      "gallery": [
+        {
+          "src": "/images/case-studies/garden-house.jpg",
+          "caption": "Exterior study"
+        },
+        {
+          "src": "/images/case-studies/garden-living.jpg",
+          "caption": "Spatial study"
+        },
+        {
+          "src": "/images/case-studies/garden-room.jpg",
+          "caption": "Interior detail"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "/images/drawings/garden-villas-1.svg",
+          "title": "Plan study"
+        },
+        {
+          "src": "/images/drawings/garden-villas-2.svg",
+          "title": "Elevation study"
+        }
+      ],
+      "video": {
+        "src": "https://videos.pexels.com/video-files/3191887/3191887-uhd_2560_1440_25fps.mp4",
+        "title": "Project overview",
+        "description": "Sample architecture footage from Pexels."
+      }
     }
   ],
   "values": [
@@ -141,10 +374,22 @@
     "Design with purpose"
   ],
   "stats": [
-    { "value": "20+", "label": "Years of practice" },
-    { "value": "000+", "label": "Projects delivered" },
-    { "value": "00", "label": "Districts reached" },
-    { "value": "4", "label": "Integrated disciplines" }
+    {
+      "value": "20+",
+      "label": "Years of practice"
+    },
+    {
+      "value": "000+",
+      "label": "Projects delivered"
+    },
+    {
+      "value": "00",
+      "label": "Districts reached"
+    },
+    {
+      "value": "4",
+      "label": "Integrated disciplines"
+    }
   ],
   "process": [
     {
@@ -178,28 +423,184 @@
   ],
   "team": [
     {
-      "name": "Binayendra BDR. Shrestha",
-      "role": "Principal Architect / Proprietor",
-      "bio": "Architecture leadership across concept, planning, design and supervision.",
-      "photoUrl": ""
+      "name": "Aarav Sharma",
+      "role": "Project Architect",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=11"
     },
     {
-      "name": "Tekton Consultancy",
-      "role": "Consulting architects and engineers",
-      "bio": "A connected professional practice supporting design, technical coordination and delivery.",
-      "photoUrl": ""
+      "name": "Saanvi Joshi",
+      "role": "Architect",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=12"
     },
     {
-      "name": "Tekton Consultancy",
-      "role": "Interior designers",
-      "bio": "Interior environments shaped around function, budget and character.",
-      "photoUrl": ""
+      "name": "Rohan Shrestha",
+      "role": "Senior Architect",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=13"
     },
     {
-      "name": "Tekton Consultancy",
-      "role": "Project management",
-      "bio": "Coordinating schedule, cost, site supervision and handover.",
-      "photoUrl": ""
+      "name": "Anika Thapa",
+      "role": "Design Architect",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=14"
+    },
+    {
+      "name": "Kabir Adhikari",
+      "role": "Structural Engineer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=15"
+    },
+    {
+      "name": "Prisha Karki",
+      "role": "Civil Engineer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=16"
+    },
+    {
+      "name": "Aayush Rai",
+      "role": "Site Engineer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=17"
+    },
+    {
+      "name": "Mira Gurung",
+      "role": "Project Manager",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=18"
+    },
+    {
+      "name": "Niraj Poudel",
+      "role": "Assistant Project Manager",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=19"
+    },
+    {
+      "name": "Aditi Basnet",
+      "role": "Interior Designer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=20"
+    },
+    {
+      "name": "Samar Khadka",
+      "role": "Landscape Designer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=21"
+    },
+    {
+      "name": "Isha Maharjan",
+      "role": "Quantity Surveyor",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=22"
+    },
+    {
+      "name": "Bibek Tamang",
+      "role": "Planning Coordinator",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=23"
+    },
+    {
+      "name": "Nisha Bhandari",
+      "role": "Site Supervisor",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=24"
+    },
+    {
+      "name": "Kiran KC",
+      "role": "BIM Coordinator",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=25"
+    },
+    {
+      "name": "Diya Shrestha",
+      "role": "Technical Architect",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=26"
+    },
+    {
+      "name": "Sujal Lama",
+      "role": "Construction Manager",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=27"
+    },
+    {
+      "name": "Riya Acharya",
+      "role": "Electrical Engineer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=28"
+    },
+    {
+      "name": "Pranav Ghimire",
+      "role": "Mechanical Engineer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=29"
+    },
+    {
+      "name": "Asha Rijal",
+      "role": "Design Coordinator",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=30"
+    },
+    {
+      "name": "Suman Shahi",
+      "role": "Architectural Associate",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=31"
+    },
+    {
+      "name": "Kritika Regmi",
+      "role": "Project Coordinator",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=32"
+    },
+    {
+      "name": "Anish Baral",
+      "role": "Quality Manager",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=33"
+    },
+    {
+      "name": "Srijana Manandhar",
+      "role": "Safety Officer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=34"
+    },
+    {
+      "name": "Roshan Maharjan",
+      "role": "Materials Coordinator",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=35"
+    },
+    {
+      "name": "Sushma Koirala",
+      "role": "Contract Administrator",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=36"
+    },
+    {
+      "name": "Nabin Basnet",
+      "role": "Urban Designer",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=37"
+    },
+    {
+      "name": "Samiksha Tuladhar",
+      "role": "Interior Architect",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=38"
+    },
+    {
+      "name": "Abhishek Pandey",
+      "role": "Graduate Architect",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=39"
+    },
+    {
+      "name": "Alisha Rana",
+      "role": "Operations Coordinator",
+      "bio": "Sample team profile. Supports project coordination, design development and delivery across the Tekton practice.",
+      "photoUrl": "https://i.pravatar.cc/480?img=40"
     }
   ]
 }
