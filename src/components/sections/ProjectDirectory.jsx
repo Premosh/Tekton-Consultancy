@@ -15,7 +15,7 @@ export default function ProjectDirectory({ projects }) {
           onClick={() => setStatus("completed")}
           className={
             status === "completed"
-              ? "border-x-4 border-accent px-5 text-accent"
+              ? "border-x-4 border-accent px-5 text-ink"
               : "border-x-4 border-line px-5 text-muted"
           }
         >
@@ -25,7 +25,7 @@ export default function ProjectDirectory({ projects }) {
           onClick={() => setStatus("ongoing")}
           className={
             status === "ongoing"
-              ? "border-x-4 border-accent px-5 text-accent"
+              ? "border-x-4 border-accent px-5 text-ink"
               : "border-x-4 border-line px-5 text-muted"
           }
         >
@@ -46,7 +46,7 @@ export default function ProjectDirectory({ projects }) {
               loading="lazy"
             />
             <div className="min-h-24 p-5 text-center">
-              <h2 className="font-display text-lg font-bold uppercase leading-tight text-accent underline decoration-1 underline-offset-2">
+              <h2 className="font-display text-lg font-bold uppercase leading-tight text-ink underline decoration-1 underline-offset-2">
                 {project.title}
               </h2>
               <p className="mt-2 text-xs uppercase tracking-[.12em] text-muted">
