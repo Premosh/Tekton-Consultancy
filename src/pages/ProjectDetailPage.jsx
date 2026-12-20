@@ -26,8 +26,9 @@ export default function ProjectDetailPage({ data }) {
         <img
           className="h-[65vh] w-full object-cover"
           src={project.image}
-          alt={project.title}
+          alt={project.imageSource ? `Representative image for ${project.category}` : project.title}
         />
+        {project.imageSource && <p className="mt-3 text-xs text-muted">Representative stock image · <a className="underline underline-offset-2" href={project.imageSource}>View source</a></p>}
         <div className="mt-12 max-w-2xl">
             <p className="eyebrow">Tekton on the project</p>
           <h2 className="font-display text-4xl font-semibold">

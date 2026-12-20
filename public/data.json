@@ -97,6 +97,42 @@
       "year": "Featured project",
       "description": "A commercial building bringing together design, engineering and delivery expertise.",
       "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      "id": "community-college-campus",
+      "title": "Community College Campus",
+      "category": "Institutional",
+      "status": "completed",
+      "featured": false,
+      "location": "Bhaktapur",
+      "year": "Completed project",
+      "description": "A campus concept focused on practical teaching spaces, shared circulation and welcoming gathering areas.",
+      "image": "/images/community-college-campus.jpg",
+      "imageSource": "https://images.unsplash.com/photo-1562774053-701939374585"
+    },
+    {
+      "id": "corporate-office-fit-out",
+      "title": "Corporate Office Fit-out",
+      "category": "Interiors",
+      "status": "completed",
+      "featured": false,
+      "location": "Kathmandu",
+      "year": "Completed project",
+      "description": "An office interior shaped around flexible work areas, meeting spaces and a cohesive material palette.",
+      "image": "/images/corporate-office-fit-out.jpg",
+      "imageSource": "https://images.unsplash.com/photo-1497366811353-6870744d04b2"
+    },
+    {
+      "id": "garden-villas",
+      "title": "Garden Villas",
+      "category": "Residential",
+      "status": "completed",
+      "featured": false,
+      "location": "Chitwan",
+      "year": "Completed project",
+      "description": "A residential villa design centered on garden views, comfortable living spaces and connections to the outdoors.",
+      "image": "/images/garden-villas.jpg",
+      "imageSource": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde"
     }
   ],
   "values": [

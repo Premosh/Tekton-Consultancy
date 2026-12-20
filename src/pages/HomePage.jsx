@@ -24,7 +24,7 @@ export default function HomePage({ data }) {
     const timer = window.setInterval(() => setActiveSlide((current) => (current + 1) % slides.length), 6000);
     return () => window.clearInterval(timer);
   }, [slides.length, reducedMotion]);
-  const [leadProject, ...otherProjects] = data.projects;
+  const [leadProject, ...otherProjects] = data.projects.filter((project) => project.featured);
   return (
     <main className="tekton-home">
       <section className="tk-hero">
