@@ -447,7 +447,7 @@ footer { @apply border-t border-line; }
 }
 
 /* Inner pages: one consistent visual language across the entire site. */
-.page-intro { position:relative; overflow:visible; min-height:0; display:flex; flex-direction:column; justify-content:flex-start; padding:clamp(70px,8vw,120px) 10vw 92px; background:#0b0b0b; border-bottom:1px solid #303030; }
+.page-intro { position:relative; overflow:clip; min-height:0; display:flex; flex-direction:column; justify-content:flex-start; padding:clamp(70px,8vw,120px) 10vw 92px; background:#0b0b0b; border-bottom:1px solid #303030; }
 .page-intro:after { content:""; position:absolute; width:36vw; height:36vw; right:-12vw; top:-15vw; border:1px solid var(--color-accent); border-radius:50%; opacity:.45; }
 .page-intro:before { content:"TEKTON / 0—"; position:absolute; right:8vw; bottom:78px; color:var(--color-accent); font:700 10px var(--font-body); letter-spacing:.18em; }
 .page-intro h1 { position:relative; z-index:1; max-width:1000px; margin:22px 0 25px; font-size:clamp(54px,8vw,122px); line-height:.9; text-transform:uppercase; }
